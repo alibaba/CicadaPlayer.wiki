@@ -8,9 +8,15 @@ you can use the pre-commit hook in the same dir,but you need to install cppcheck
 
 ## How to Write a Git Commit Message
 
-We use [this standard](https://chris.beams.io/posts/git-commit/).
+We use [angular standard](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit-message-format).
 
-You can use the commit-msg git hook in  git_hooks/, but you need to install python 3.
+You can use the commitizen tool
+```
+npm install -g commitizen
+npm install -g cz-conventional-changelog
+echo '{ "path": "cz-conventional-changelog" }' > ~/.czrc
+```
+use "git cz" instead of "git commit"
 
 
 ## How to make a pull request
