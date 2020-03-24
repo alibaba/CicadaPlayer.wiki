@@ -1,23 +1,29 @@
 
-## Code style
-
-We use astyle to format code
-
-Look at git_hooks/astyle-options.txt,
-you can use the pre-commit hook in the same dir,but you need to install cppcheck and astyle.
-
 ## How to Write a Git Commit Message
 
 We use [angular standard](https://github.com/angular/angular/blob/master/CONTRIBUTING.md#commit-message-format).
 
 You can use the commitizen tool
-```
+```bash
 npm install -g commitizen
 npm install -g cz-conventional-changelog
 echo '{ "path": "cz-conventional-changelog" }' > ~/.czrc
 ```
 use "git cz" instead of "git commit"
 
+
+## Code style
+
+We use clang format tool to format code use the .clang-format file
+in the root directory of the repository and is discovered by the tool automatically.
+
+In general, after you make your changes you can do the following
+```bash
+git add <list of files>
+git clang-format
+git add <list of files that got formatting changes>
+git cz -s
+```
 
 ## How to make a pull request
 
