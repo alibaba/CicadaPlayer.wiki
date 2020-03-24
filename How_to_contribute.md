@@ -17,6 +17,16 @@ use "git cz" instead of "git commit"
 We use clang format tool to format code use the .clang-format file
 in the root directory of the repository and is discovered by the tool automatically.
 
+If you didn't have the clang-format tool, install it:
+```bash
+sudo apt install clang-format
+```
+or
+
+```bash
+brew install clang-format
+```
+
 In general, after you make your changes you can do the following
 ```bash
 git add <list of files>
